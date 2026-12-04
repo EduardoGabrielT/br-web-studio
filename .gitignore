@@ -1,0 +1,17 @@
+# Dependências do Node (caso use no futuro)
+node_modules/
+
+# Arquivos de sistema do Windows/Mac
+.DS_Store
+Thumbs.db
+
+# Configurações do VS Code (opcional)
+.vscode/
+
+# Arquivos de log (caso use servidores locais)
+*.log
+npm-debug.log*
+
+# Arquivos de ambiente (para senhas e chaves - sempre ignore!)
+.env
+.env.local

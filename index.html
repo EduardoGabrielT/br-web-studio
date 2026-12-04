@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BR Web Studio - Criamos sites, landing pages e catálogos digitais que transformam visitas em oportunidades reais.">
+  <title>BR Web Studio | Presença Digital que Vende</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Tailwind Custom Config -->
+  <script src="tailwind.config.js"></script>
+</head>
+<body class="font-body text-text-primary antialiased">
+  
+  <!-- HEADER -->
+  <header class="header fixed top-0 left-0 right-0 z-50">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Navegação principal">
+      <div class="flex items-center justify-between h-18 lg:h-20">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-3 text-primary font-display font-bold text-xl lg:text-2xl" aria-label="BR Web Studio - Início">
+          <span class="relative">
+            <span class="bg-gradient-to-r from-brand-pink-light to-brand-pink-dark bg-clip-text text-transparent font-display font-bold text-2xl">BR</span>
+            <span class="absolute -bottom-1 left-0 w-full h-0.5 bg-gradient-to-r from-brand-pink-light to-brand-pink-dark rounded-full" aria-hidden="true"></span>
+          </span>
+          <span class="hidden sm:inline">WEB Studio</span>
+        </a>
+        
+        <!-- Desktop Navigation -->
+        <div class="hidden lg:flex items-center gap-2">
+          <div class="flex items-center gap-1">
+            <a href="#inicio" class="nav-pill px-4 py-2 text-sm font-body font-medium" data-nav="inicio">Início</a>
+            <a href="#servicos" class="nav-link px-3 py-2 text-sm" data-nav="servicos">Serviços</a>
+            <a href="#projetos" class="nav-link px-3 py-2 text-sm" data-nav="projetos">Projetos</a>
+            <a href="#como-funciona" class="nav-link px-3 py-2 text-sm" data-nav="como-funciona">Como funciona</a>
+          </div>
+          <a href="#contato" class="btn-primary ml-2 px-5 py-2.5 rounded-xl text-sm font-display font-semibold flex items-center gap-2" data-nav="contato">
+            <i class="fa-solid fa-envelope"></i>
+            Solicitar orçamento
+          </a>
+        </div>
+        
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="lg:hidden p-2 rounded-lg text-text-secondary hover:text-primary hover:bg-white/5 transition-colors" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+      
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="lg:hidden bg-bg-main border-t border-border-subtle">
+        <div class="px-4 py-6 space-y-3">
+          <a href="#inicio" class="block px-3 py-3 rounded-lg text-text-secondary hover:text-primary hover:bg-white/5 transition-colors font-body font-medium" data-nav-mobile="inicio">Início</a>
+          <a href="#servicos" class="block px-3 py-3 rounded-lg text-text-secondary hover:text-primary hover:bg-white/5 transition-colors font-body font-medium" data-nav-mobile="servicos">Serviços</a>
+          <a href="#projetos" class="block px-3 py-3 rounded-lg text-text-secondary hover:text-primary hover:bg-white/5 transition-colors font-body font-medium" data-nav-mobile="projetos">Projetos</a>
+          <a href="#como-funciona" class="block px-3 py-3 rounded-lg text-text-secondary hover:text-primary hover:bg-white/5 transition-colors font-body font-medium" data-nav-mobile="como-funciona">Como funciona</a>
+          <a href="#contato" class="btn-primary block w-full text-center px-5 py-3 rounded-xl mt-2 font-display font-semibold" data-nav-mobile="contato">
+            <i class="fa-solid fa-envelope mr-2"></i>
+            Solicitar orçamento
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  
+  <!-- MAIN -->
+  <main>
+    <!-- HERO SECTION -->
+    <section id="inicio" class="relative min-h-screen flex items-center pt-20 lg:pt-28 pb-20 lg:pb-28 overflow-hidden" aria-labelledby="hero-title">
+      <!-- Hero Glow Background -->
+      <div class="hero-glow-bg" aria-hidden="true"></div>
+      
+      <!-- Subtle Grid Pattern -->
+      <div class="absolute inset-0 opacity-[0.02] bg-[url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cpath d="M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z"%2F%3E%3C/g%3E%3C/svg%3E')] pointer-events-none" aria-hidden="true"></div>
+      
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          
+          <!-- LEFT: TEXT CONTENT -->
+          <div class="lg:order-1 reveal">
+            <!-- Badge -->
+            <span class="badge-tag mb-6" style="animation-delay: 100ms;">
+              <i class="fa-solid fa-sparkles"></i>
+              Presença digital que vende
+            </span>
+            
+            <!-- H1 Title -->
+            <h1 id="hero-title" class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl leading-[1.1] mb-6" style="animation-delay: 200ms;">
+              Seu negócio merece uma presença digital 
+              <span class="text-gradient-brand">que vende.</span>
+            </h1>
+            
+            <!-- Subtitle -->
+            <p class="font-body text-text-secondary text-lg sm:text-xl max-w-xl leading-relaxed mb-10" style="animation-delay: 300ms;">
+              Criamos sites, landing pages e catálogos digitais para transformar visitas em oportunidades reais.
+            </p>
+            
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 mb-10" style="animation-delay: 400ms;">
+              <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" class="btn-primary px-7 py-4 rounded-xl font-display font-semibold text-center shadow-btn-primary flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp"></i>
+                Conversar no WhatsApp
+                <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+              <a href="#projetos" class="btn-secondary px-7 py-4 rounded-xl font-display font-semibold text-center flex items-center justify-center gap-2">
+                <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+                </svg>
+                Conhecer projetos
+                <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+            </div>
+            
+            <!-- Trust Icons (3 items) -->
+            <div class="flex flex-wrap items-center gap-6 sm:gap-8" style="animation-delay: 500ms;">
+              <div class="trust-item">
+                <i class="fa-solid fa-headset"></i>
+                <span>Atendimento próximo</span>
+              </div>
+              <div class="trust-item">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Design responsivo</span>
+              </div>
+              <div class="trust-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Projeto sob medida</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- RIGHT: HERO IMAGE (Notebook + Phone) -->
+          <div class="lg:order-2 hero-image-container reveal-right" style="animation-delay: 300ms;">
+            <div class="relative w-full flex justify-center">
+              <img 
+                src="img/notebook-celular.png" 
+                alt="Notebook e Celular" 
+                class="hero-notebook-custom"
+                loading="eager"
+                fetchpriority="high"
+              >
+            </div>
+          </div>
+          
+        </div>
+      </div>
+      
+      <!-- Scroll Indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce" aria-hidden="true">
+        <svg class="w-6 h-6 text-text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+        </svg>
+      </div>
+    </section>
+    
+    <!-- SERVICES SECTION -->
+    <section id="servicos" class="py-12 lg:py-16 relative" aria-labelledby="services-title">
+      <div class="absolute inset-0 bg-gradient-to-b from-transparent via-brand-pink/5 to-transparent pointer-events-none" aria-hidden="true"></div>
+      
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 lg:mb-20 reveal">
+          <span class="badge-tag mb-6 inline-flex">
+            <i class="fa-solid fa-rocket"></i>
+            Nossos Serviços
+          </span>
+          <h2 id="services-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl leading-tight mb-4">
+            Soluções para seu negócio 
+            <span class="text-gradient-brand">crescer online</span>
+          </h2>
+          <p class="font-body text-text-secondary text-lg leading-relaxed">
+            Da estratégia ao lançamento: produtos digitais pensados para converter.
+          </p>
+        </div>
+        
+        <!-- Services Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          
+          <!-- CARD 1: Landing Pages -->
+          <article class="service-card reveal" style="animation-delay: 100ms;">
+            <div class="service-image-wrapper relative w-full">
+              <img 
+                src="img/card1.png" 
+                alt="Landing Pages" 
+                loading="lazy"
+              >
+            </div>
+          </article>
+          
+          <!-- CARD 2: Sites Profissionais -->
+          <article class="service-card reveal" style="animation-delay: 200ms;">
+            <div class="service-image-wrapper relative w-full">
+              <img 
+                src="img/card2.png" 
+                alt="Sites profissionais" 
+                loading="lazy"
+              >
+            </div>
+          </article>
+          
+          <!-- CARD 3: Catálogos Digitais -->
+          <article class="service-card reveal" style="animation-delay: 300ms;">
+            <div class="service-image-wrapper relative w-full">
+              <img 
+                src="img/card3.png" 
+                alt="Catálogos digitais" 
+                loading="lazy"
+              >
+            </div>
+          </article>
+          
+        </div>
+        
+        <!-- CTA Bottom Services -->
+        <div class="text-center mt-16 reveal" style="animation-delay: 400ms;">
+          <a href="#contato" class="btn-primary inline-flex items-center gap-2 px-8 py-4 rounded-xl font-display font-semibold shadow-btn-primary">
+            <i class="fa-solid fa-comments"></i>
+            Quero um Orçamento Personalizado
+          </a>
+        </div>
+      </div>
+    </section>
+    
+    <!-- CTA SECTION -->
+    <section id="contato" class="py-20 lg:py-28 relative overflow-hidden" aria-labelledby="cta-title">
+      <div class="absolute inset-0 bg-gradient-to-br from-brand-pink/10 via-transparent to-brand-pink-dark/10 pointer-events-none" aria-hidden="true"></div>
+      <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cpath d="M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z"%2F%3E%3C/g%3E%3C/svg%3E')] opacity-[0.02] pointer-events-none" aria-hidden="true"></div>
+      <div class="cta-glow" aria-hidden="true"></div>
+      
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 reveal">
+        <span class="badge-tag mb-6 inline-flex mx-auto">
+          <i class="fa-solid fa-headset"></i>
+          Vamos Conversar?
+        </span>
+        <h2 id="cta-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl leading-tight mb-6">
+          Pronto para transformar sua 
+          <span class="text-gradient-brand">presença digital</span>?
+        </h2>
+        <p class="font-body text-text-secondary text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
+          Agende uma call gratuita de 30 minutos. Vamos entender seu negócio, seus objetivos e traçar a melhor estratégia técnica para o seu projeto.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-4 rounded-xl font-display font-semibold shadow-btn-primary flex items-center justify-center gap-2">
+            <i class="fa-brands fa-whatsapp"></i>
+            Falar no WhatsApp
+          </a>
+          <a href="mailto:contato@brwebstudio.com.br" class="btn-secondary px-8 py-4 rounded-xl font-display font-semibold flex items-center justify-center gap-2">
+            <i class="fa-solid fa-envelope"></i>
+            Enviar E-mail
+          </a>
+        </div>
+      </div>
+    </section>
+    
+  </main>
+  
+  <!-- FOOTER -->
+  <footer class="bg-bg-main border-t border-border-subtle py-16 lg:py-20" role="contentinfo">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 lg:gap-12 mb-12">
+        
+        <!-- Brand -->
+        <div class="md:col-span-2 lg:col-span-1">
+          <a href="#" class="flex items-center gap-3 text-primary font-display font-bold text-xl mb-4" aria-label="BR Web Studio - Início">
+            <span class="relative">
+              <span class="bg-gradient-to-r from-brand-pink-light to-brand-pink-dark bg-clip-text text-transparent font-display font-bold text-2xl">BR</span>
+              <span class="absolute -bottom-1 left-0 w-full h-0.5 bg-gradient-to-r from-brand-pink-light to-brand-pink-dark rounded-full" aria-hidden="true"></span>
+            </span>
+            <span>WEB Studio</span>
+          </a>
+          <p class="font-body text-text-secondary text-sm leading-relaxed mb-6 max-w-xs">
+            Transformamos ideias em produtos digitais de alta performance. Design estratégico, código limpo e resultados mensuráveis.
+          </p>
+          <div class="flex items-center gap-4">
+            <a href="#" class="w-10 h-10 rounded-lg bg-bg-card-from flex items-center justify-center text-text-secondary hover:text-primary hover:bg-white/10 transition-colors" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-lg bg-bg-card-from flex items-center justify-center text-text-secondary hover:text-primary hover:bg-white/10 transition-colors" aria-label="Instagram" target="_blank" rel="noopener">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-lg bg-bg-card-from flex items-center justify-center text-text-secondary hover:text-primary hover:bg-white/10 transition-colors" aria-label="GitHub" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-lg bg-bg-card-from flex items-center justify-center text-text-secondary hover:text-primary hover:bg-white/10 transition-colors" aria-label="Dribbble" target="_blank" rel="noopener">
+              <i class="fa-brands fa-dribbble"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Links: Serviços -->
+        <nav aria-label="Serviços">
+          <h3 class="font-display font-semibold text-primary mb-4">Serviços</h3>
+          <ul class="space-y-3 font-body text-sm">
+            <li><a href="#servicos" class="text-text-secondary hover:text-brand-pink-light transition-colors">Landing Pages</a></li>
+            <li><a href="#servicos" class="text-text-secondary hover:text-brand-pink-light transition-colors">Sites profissionais</a></li>
+            <li><a href="#servicos" class="text-text-secondary hover:text-brand-pink-light transition-colors">Catálogos digitais</a></li>
+            <li><a href="#servicos" class="text-text-secondary hover:text-brand-pink-light transition-colors">Manutenção & Suporte</a></li>
+          </ul>
+        </nav>
+        
+        <!-- Links: Empresa -->
+        <nav aria-label="Empresa">
+          <h3 class="font-display font-semibold text-primary mb-4">Empresa</h3>
+          <ul class="space-y-3 font-body text-sm">
+            <li><a href="#sobre" class="text-text-secondary hover:text-brand-pink-light transition-colors">Sobre Nós</a></li>
+            <li><a href="#projetos" class="text-text-secondary hover:text-brand-pink-light transition-colors">Projetos</a></li>
+            <li><a href="#blog" class="text-text-secondary hover:text-brand-pink-light transition-colors">Blog & Insights</a></li>
+            <li><a href="#carreiras" class="text-text-secondary hover:text-brand-pink-light transition-colors">Carreiras</a></li>
+          </ul>
+        </nav>
+        
+        <!-- Contact -->
+        <address class="font-body text-sm font-normal not-italic" aria-label="Contato">
+          <h3 class="font-display font-semibold text-primary mb-4">Contato</h3>
+          <ul class="space-y-3 text-text-secondary">
+            <li class="flex items-center gap-2">
+              <i class="fa-solid fa-map-marker-alt text-brand-pink-light text-xs"></i>
+              <span>São Paulo, SP - Brasil</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fa-solid fa-envelope text-brand-pink-light text-xs"></i>
+              <a href="mailto:contato@brwebstudio.com.br" class="hover:text-brand-pink-light transition-colors">contato@brwebstudio.com.br</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fa-brands fa-whatsapp text-brand-pink-light text-xs"></i>
+              <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" class="hover:text-brand-pink-light transition-colors">(11) 99999-9999</a>
+            </li>
+          </ul>
+        </address>
+        
+      </div>
+      
+      <!-- Bottom Bar -->
+      <div class="pt-8 border-t border-border-subtle flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="font-body text-text-muted text-sm">
+          © 2024 BR Web Studio. Todos os direitos reservados.
+        </p>
+        <div class="flex items-center gap-6 font-body text-text-muted text-sm">
+          <a href="#privacidade" class="hover:text-brand-pink-light transition-colors">Política de Privacidade</a>
+          <a href="#termos" class="hover:text-brand-pink-light transition-colors">Termos de Uso</a>
+          <a href="#cookies" class="hover:text-brand-pink-light transition-colors">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- WHATSAPP FLOATING BUTTON -->
+  <a 
+    href="https://wa.me/5511999999999" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    class="whatsapp-fab"
+    aria-label="Falar no WhatsApp - Atendimento BR Web Studio"
+  >
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  </a>
+  
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
