@@ -468,3 +468,11 @@ body {
   max-height: 500px;
   opacity: 1;
 }
+
+/* Fallback de segurança para navegadores que não rodam o JS */
+@media screen and (max-width: 1024px) {
+  .reveal, .reveal-right, .reveal-left {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

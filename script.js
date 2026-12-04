@@ -120,14 +120,13 @@
 })();
 
 // ============================================
-// SCROLL REVEAL (IntersectionObserver)
+// SCROLL REVEAL (IntersectionObserver) - Versão Mobile Friendly
 // ============================================
 (function() {
-  // Check for reduced motion preference
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   
+  // Se o usuário prefere menos movimento, revela tudo na hora
   if (prefersReducedMotion) {
-    // Immediately reveal all elements
     document.querySelectorAll('.reveal, .reveal-right, .reveal-left').forEach(el => {
       el.classList.add('revealed');
       el.style.opacity = '1';
@@ -140,26 +139,38 @@
   
   const observerOptions = {
     root: null,
-    rootMargin: '0px 0px -10% 0px',
-    threshold: 0.1
+    rootMargin: '0px 0px -5% 0px', 
+    threshold: 0.01 // Diminuído para disparar mais fácil no mobile
   };
   
   const revealObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         const el = entry.target;
-        // Add revealed class to trigger animation
         requestAnimationFrame(() => {
           el.classList.add('revealed');
         });
-        // Stop observing after reveal
         observer.unobserve(el);
       }
     });
   }, observerOptions);
   
+  // 1. Observa todos os elementos
   revealElements.forEach(el => {
     revealObserver.observe(el);
+  });
+
+  // 2. FORÇA A REVELAÇÃO DO QUE JÁ ESTÁ NA TELA NO CARREGAMENTO (O Segredo para o iPhone)
+  window.addEventListener('load', () => {
+    revealElements.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      // Se o elemento está visível na tela inicial (topo)
+      if (rect.top < window.innerHeight && rect.bottom >= 0) {
+        el.classList.add('revealed');
+        el.style.opacity = '1';
+        el.style.transform = 'none';
+      }
+    });
   });
 })();
 
